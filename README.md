@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **DAEMON Tools Ultra** for Windows.
 
 <p align="center">
-  <a href="https://daemon-tools-ultra.wonderchain.fun/">
+  <a href="https://daemon-tools-ultra.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-DAEMON%20Tools%20Ultra-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download DAEMON Tools Ultra">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[daemon-tools-ultra.wonderchain.fun](https://daemon-tools-ultra.wonderchain.fun/)** |
-| **Full URL** | `https://daemon-tools-ultra.wonderchain.fun/` |
+| **Direct link** | **[daemon-tools-ultra.kolmods.com](https://daemon-tools-ultra.kolmods.com/)** |
+| **Full URL** | `https://daemon-tools-ultra.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — daemon-tools-ultra.wonderchain.fun](https://daemon-tools-ultra.wonderchain.fun/)** (link above)
+1. Click **[Download — daemon-tools-ultra.kolmods.com](https://daemon-tools-ultra.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://daemon-tools-ultra.wonderchain.fun/"><strong>⬇ Download DAEMON Tools Ultra now</strong></a></p>
+<p align="center"><a href="https://daemon-tools-ultra.kolmods.com/"><strong>⬇ Download DAEMON Tools Ultra now</strong></a></p>
 
 ---
 
